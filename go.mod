@@ -18,7 +18,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/googleapis/gax-go/v2 v2.16.0
 	github.com/iden3/go-iden3-crypto v0.0.17
-	github.com/jackc/pgx/v5 v5.9.0
+	github.com/jackc/pgx/v5 v5.9.2
 	github.com/mcuadros/go-defaults v1.2.0
 	github.com/nats-io/nats.go v1.48.0
 	github.com/spf13/cobra v1.10.2
